@@ -55,9 +55,9 @@
 ### 3. Тёмная тема
 <table>
   <tr>
-    <td align="center"><img src="Image/DarkTheme1.jpg" width="100%"/><br/><sub>Тёмная тема — главный экран</sub></td>
-    <td align="center"><img src="Image/DarkTheme2.jpg" width="100%"/><br/><sub>Тёмная тема — форма / раздел</sub></td>
-    <td align="center"><img src="Image/DarkTheme3.jpg" width="100%"/><br/><sub>Тёмная тема — доступы / настройки</sub></td>
+    <td align="center"><img src="Image/DarkTheme1.jpg" width="100%"/><br/><sub>Тёмная тема: главный экран</sub></td>
+    <td align="center"><img src="Image/DarkTheme2.jpg" width="100%"/><br/><sub>Тёмная тема: форма / раздел</sub></td>
+    <td align="center"><img src="Image/DarkTheme3.jpg" width="100%"/><br/><sub>Тёмная тема: доступы / настройки</sub></td>
   </tr>
 </table>
 
